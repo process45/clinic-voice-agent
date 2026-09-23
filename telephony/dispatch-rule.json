@@ -1,0 +1,10 @@
+{
+  "dispatch_rule": {
+    "rule": { "dispatchRuleIndividual": { "roomPrefix": "clinic-call-" } },
+    "name": "Northgate clinic calls",
+    "hidePhoneNumber": false,
+    "roomConfig": {
+      "agents": [ { "agentName": "clinic-voice-appointments", "metadata": "{\"channel\":\"inbound-phone\"}" } ]
+    }
+  }
+}
